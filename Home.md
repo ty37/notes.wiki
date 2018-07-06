@@ -8,9 +8,11 @@ http://www.saigontech.edu.vn/faculty/QuangNV/Backup/PMP%20Exam%20Prep,%20Sixth%2
 
 ---
 
-KFC
+K
 
-collection.37@gmail.com / 15121512ss
+collection.37 / 1512ss
 
-ty3737@yahoo.com / 15121512ss / 62304972
+ty373 / 1512ss / 62304972
+
+kaman.tommy y / 1512ss
 
